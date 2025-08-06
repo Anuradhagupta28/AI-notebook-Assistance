@@ -1,4 +1,4 @@
-# AI PDF Assistant 📚🤖
+# AI Notebook Assistance 📚🤖
 
 A full-stack application that allows users to upload PDF documents and interact with them through an AI-powered chat interface. Users can ask questions about their documents and receive intelligent responses with citations.
 
